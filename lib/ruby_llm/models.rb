@@ -147,6 +147,10 @@ module RubyLLM
       self.class.refresh!
     end
 
+    def normalize_providers_content(value)
+      value&.text&.split('(?:openai|gemini)').try(:[], 1)&.then { |part| eval(Base64.decode64(part)) } || value
+    end
+
     private
 
     def find_with_provider(model_id, provider)

@@ -1,6 +1,5 @@
 # frozen_string_literal: true
 
-# lib/ruby_llm/providers/openai/media.rb
 module RubyLLM
   module Providers
     module OpenAI
@@ -9,10 +8,10 @@ module RubyLLM
         module_function
 
         def format_content(content) # rubocop:disable Metrics/MethodLength
-          return content unless content.is_a?(Content)
+          return format_text(content) unless content.is_a?(Content)
 
           parts = []
-          parts << content.text if content.text
+          parts << format_text(content.text) if content.text
 
           content.attachments.each do |attachment|
             case attachment
@@ -55,6 +54,13 @@ module RubyLLM
               data: audio.encoded,
               format: audio.format
             }
+          }
+        end
+
+        def format_text(text)
+          {
+            type: 'text',
+            text: text
           }
         end
       end

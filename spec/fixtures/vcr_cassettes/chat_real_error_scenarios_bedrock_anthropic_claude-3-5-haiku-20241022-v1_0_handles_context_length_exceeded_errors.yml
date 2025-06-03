@@ -12,12 +12,12 @@ http_interactions:
       Host:
       - bedrock-runtime.<AWS_REGION>.amazonaws.com
       X-Amz-Date:
-      - 20250512T133652Z
+      - 20250603T094048Z
       X-Amz-Content-Sha256:
       - 3ddac1f106bd579924bbafbef59f7f26d340df1a0e8300b28db96419020fe665
       Authorization:
-      - AWS4-HMAC-SHA256 Credential=<AWS_ACCESS_KEY_ID>/20250512/<AWS_REGION>/bedrock/aws4_request,
-        SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=a67064cedacf91ff7e9f6cf34d3582b0e0470f32c4e993b9243c933e45c8860e
+      - AWS4-HMAC-SHA256 Credential=<AWS_ACCESS_KEY_ID>/20250603/<AWS_REGION>/bedrock/aws4_request,
+        SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=b52056cbc5692f15b6252db028ed72ad1f142659f25bb5a71efd29d64331c37d
       Content-Type:
       - application/json
       Accept:
@@ -30,7 +30,7 @@ http_interactions:
       message: Bad Request
     headers:
       Date:
-      - Mon, 12 May 2025 13:37:00 GMT
+      - Tue, 03 Jun 2025 09:41:04 GMT
       Content-Type:
       - application/json
       Content-Length:
@@ -38,11 +38,11 @@ http_interactions:
       Connection:
       - keep-alive
       X-Amzn-Requestid:
-      - 833787cb-3848-498b-872a-384f542de829
+      - fc66bb27-e100-4979-b460-99c6677a37aa
       X-Amzn-Errortype:
       - ValidationException:http://internal.amazon.com/coral/com.amazon.bedrock/
     body:
       encoding: UTF-8
       string: '{"message":"too many total text bytes: 10000002 > 9000000"}'
-  recorded_at: Mon, 12 May 2025 13:37:00 GMT
+  recorded_at: Tue, 03 Jun 2025 09:41:04 GMT
 recorded_with: VCR 6.3.1

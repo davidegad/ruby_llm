@@ -23,7 +23,7 @@ http_interactions:
       message: Bad Request
     headers:
       Date:
-      - Mon, 12 May 2025 13:37:38 GMT
+      - Tue, 03 Jun 2025 09:41:47 GMT
       Content-Type:
       - application/json
       Content-Length:
@@ -35,7 +35,7 @@ http_interactions:
       Access-Control-Allow-Credentials:
       - 'true'
       X-Ds-Trace-Id:
-      - f5098ec5be643588fefb05bf4449740c
+      - 03b069789bde31e31be27b0521439e9e
       Strict-Transport-Security:
       - max-age=31536000; includeSubDomains; preload
       X-Content-Type-Options:
@@ -53,5 +53,5 @@ http_interactions:
       string: '{"error":{"message":"This model''s maximum context length is 65536
         tokens. However, you requested 1250019 tokens (1250019 in the messages, 0
         in the completion). Please reduce the length of the messages or completion.","type":"invalid_request_error","param":null,"code":"invalid_request_error"}}'
-  recorded_at: Mon, 12 May 2025 13:37:38 GMT
+  recorded_at: Tue, 03 Jun 2025 09:41:47 GMT
 recorded_with: VCR 6.3.1
